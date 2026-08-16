@@ -6,7 +6,7 @@ A Facial Expression Recognition (FER) model.
 
 ## Authors
 
-- Aryan Mahajan (23B1077)
+- Aryan Mahajan (23B1076)
 - Priyanshu Kumar (23B0970)
 
 ## Repository
